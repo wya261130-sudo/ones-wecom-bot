@@ -1,0 +1,10 @@
+# 本地敏感配置与运行时数据
+.env
+tasks.json
+logs/
+
+# 编译产物（通过 GitHub Releases 发布）
+dist/
+
+# 本地会话跟踪文档
+PROJECT_TRACKING.md
